@@ -2,7 +2,7 @@ import { LuNotebookPen } from "react-icons/lu"
 
 const Navbar = () => {
     return (
-        <div className="bg-[#f0f1eb]">
+        <div className="bg-[#f4f4f4]">
             <nav className="flex justify-between gap-4 items-center py-4 container mx-auto">
                 <span className="flex gap-1">
                     <LuNotebookPen className="bg-[#0e7c66] px-1 rounded-md text-white h-[35px] w-[35px]" />

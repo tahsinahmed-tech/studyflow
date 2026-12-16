@@ -2,7 +2,7 @@ import React from 'react';
 
 const Stats = () => {
     return (
-        <div className='bg-[#f0f1eb] text-slate-400 text-center py-12'>
+        <div className='bg-[#f4f4f4] text-slate-400 text-center py-12'>
             <div className='container mx-auto grid grid-cols-4'>
                 <div className=''>
                     <h2 className='font-semibold text-4xl text-[#0e7c66]'>12,400</h2>
